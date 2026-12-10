@@ -1,0 +1,4 @@
+cargo.db
+data/
+results/
+__pycache__/
