@@ -77,4 +77,4 @@ The SQL is written for SQLite. Date functions (`julianday`, `strftime`) would ne
 
 ## Author
 
-Victor Orebo, data analyst, Nairobi. [Portfolio](https://sites.google.com/view/victororebo) | [LinkedIn](https://www.linkedin.com/in/victor-orebo)
+Victor Orebo, data analyst, Nairobi. [Portfolio](https://orebovictor-creator.github.io/) | [LinkedIn](https://www.linkedin.com/in/victor-orebo)
